@@ -19,7 +19,7 @@ Chaque dossier contient un profil complet, un tableau de mapping TTPs, une layer
 | [APT29 / Midnight Blizzard](./groups/APT29-MidnightBlizzard/) |  Russie (SVR) | Espionnage — opération orchestrée par IA (2026) |  Complet | 30 (2026) |
 | [CyberAv3ngers / Shahid Kaveh](./groups/CyberAv3ngers/) |  Iran (IRGC-CEC) | Sabotage OT — attaque des frigos en France (2026) |  Complet | 40 (ICS + Ent.) |
 | [Salt Typhoon](./groups/SaltTyphoon/) |  Chine | Espionnage télécom — ARTEX (2026) |  Complet | 62 |
-| LazarusGroup |  Corée du Nord | Espionnage / Sabotage / Extorsion |  En cours | — |
+| [LazarusGroup](./groups/LazarusGroup/) |  Corée du Nord | Espionnage / Sabotage / Extorsion |  Complet | 41 |
 | Volt Typhoon |  Chine | * |  À faire | — |
 | BlackCat/ ALPHV | * | * |  À faire | — |
 | TA505 | * | *|  À faire | — |

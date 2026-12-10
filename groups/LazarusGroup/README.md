@@ -1,12 +1,5 @@
 # Lazarus Group — CTI Profile
 
-![ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-G0032-red)
-![Type](https://img.shields.io/badge/Type-APT%20Etatique%20Nord%20Coreen-red)
-![Status](https://img.shields.io/badge/Status-Extremement%20Actif%202025--2026-red)
-![Cutoff](https://img.shields.io/badge/Evidence%20Cutoff-Mars%202026-blue)
-![TLP](https://img.shields.io/badge/TLP-WHITE-white)
-![Lien](https://img.shields.io/badge/RGB-Reconnaissance%20General%20Bureau-red)
-
 | Champ | Valeur |
 |-------|--------|
 | **Nom** | Lazarus Group |
@@ -27,7 +20,7 @@ Lazarus est le **seul groupe APT étatique qui combine les trois motivations sim
 2. **Sabotage** — comme Sandworm — attaques destructrices (Sony 2014, WannaCry 2017)
 3. **Financier** — comme un groupe cybercriminel — $6,75 Mds crypto volés
 
-> *"Lazarus? They do it all. This notorious group has made a name for itself by combining espionage, sabotage, and massive financial theft into a single, formidable operation."* — Picus Security
+
 
 ## Fichiers
 
