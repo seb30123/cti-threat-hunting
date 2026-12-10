@@ -132,17 +132,6 @@
 
 ---
 
-## 8. Impact sur ce dépôt
-
-| Action | Détail |
-|--------|--------|
-| ✅ Ajout | APT29-MidnightBlizzard, CyberAv3ngers, SaltTyphoon (ATT&CK v20.1) |
-| 🔄 À mettre à jour | **APT28** : LAMEHUG / PROMPTSTEAL (S9035) et migration v18 → v20 (T1562.001 → T1685, T1070.001 → T1685.005, T1574.002 → T1574.001) |
-| 🔄 À mettre à jour | **NoName057** : sanctions UE du 16 nov. 2026 |
-| 🔄 À mettre à jour | **APT44 / LockBit / Lapsus$** : remapping v20 (Stealth TA0005 / Defense Impairment TA0112) |
-| ➕ Candidats | **Volt Typhoon** (déjà « À faire »), **APT42 / CALANQUE ION** (IA + Iran), **Storm-0940** (cas ARTEX de référence) |
-
----
 
 ## Sources principales
 
