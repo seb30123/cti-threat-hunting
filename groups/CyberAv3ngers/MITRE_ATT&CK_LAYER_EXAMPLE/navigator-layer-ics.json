@@ -1,0 +1,273 @@
+{
+  "name": "CyberAv3ngers / Shahid Kaveh (G1027) — ATT&CK for ICS (déc. 2026)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "ics-attack",
+  "description": "Mapping ATT&CK for ICS v20.1 : techniques officielles G1027 + IOControl (S9046) + attaque des contrôleurs de froid en France (11-12 oct. 2026, attribuée par le C4 à l'unité Shahid Kaveh de l'IRGC-CEC). Rose = impact/process ; bleu = officiel MITRE.",
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true
+  },
+  "hideDisabled": false,
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#E74C3C"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "Officiel MITRE",
+      "color": "#4A69BD"
+    },
+    {
+      "label": "Impact / process 2026",
+      "color": "#E84393"
+    },
+    {
+      "label": "HIGH 2026",
+      "color": "#E74C3C"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Evidence cutoff",
+      "value": "2026-12-10"
+    },
+    {
+      "name": "MITRE",
+      "value": "G1027 (ICS v20.1)"
+    },
+    {
+      "name": "Techniques",
+      "value": "24"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#1B1F3B",
+  "techniques": [
+    {
+      "techniqueID": "T0883",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Superviseurs web de réfrigération exposés sur Internet (2026) — confirmé par le rapport C4 [MITRE G1027 + C4 (R2)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0886",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Accès à l'interface web HTTP/HTTPS du superviseur (2026) — confirmé par le rapport C4 [MITRE G1027 + C4 (R2)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0871",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1701.003",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Backdoor IOControl (ARM32, MQTT/DoH) [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0889",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1694.001",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Mots de passe faibles / par défaut sur les contrôleurs (2026) — confirmé par le rapport C4 [MITRE G1027 + C4 (R2)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1692.001",
+      "tactic": "evasion",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0846.001",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Backdoor IOControl (ARM32, MQTT/DoH) ; 2026 : Scans Modbus TCP/502 visant notamment des équipements Schneider Electric (énergie/eau) [MITRE S9046 (IOControl) + C4 / ANSSI (R2)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0843",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0845",
+      "tactic": "collection",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0869.001",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Backdoor IOControl (ARM32, MQTT/DoH) [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0869.002",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Backdoor IOControl (ARM32, MQTT/DoH) [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0885",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0838",
+      "tactic": "inhibit-response-function",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0892",
+      "tactic": "inhibit-response-function",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1695",
+      "tactic": "inhibit-response-function",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0836",
+      "tactic": "impair-process-control",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — Modification des consignes de dégivrage des contrôleurs de froid (≈700 sites FR, 11-12 oct. 2026) [C4 / ANSSI (R2)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0826",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — Rayons froids retirés de la vente (2026) — confirmé par le rapport C4 [MITRE G1027 + C4 (R2)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0827",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0828",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — Pertes alimentaires et matérielles estimées à des dizaines de M€ [C4 / ANSSI (R2), Recorded Future (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0829",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0831",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — Prise de contrôle des régulateurs : températures fixées hautes [C4 / ANSSI (R2)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0879",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — Au moins 15 départs de feu (2026) — confirmé par le rapport C4 [MITRE G1027 + C4 (R2)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T0880",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (Unitronics 2023, AA23-335A…) [MITRE G1027]",
+      "enabled": true,
+      "showSubtechniques": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+type,indicator,description,evidence,freshness,confidence,first_seen,source_ref,campaign,action
+note,Pas d'IP/hash publiés dans les sources consultées,"Salt Typhoon change souvent d'infrastructure ; listes IOC officielles téléchargeables avec AA25-239A (R3). Prioriser CVE, configurations réseau et comportements",soft,volatile,HIGH,2025-08,R3,Telecom,Importer les IOCs officiels AA25-239A dans le SIEM
+cve,CVE-2023-20198,Cisco IOS XE Web UI — contournement d'authentification,hard,durable_pattern,HIGH,2023,R3,Telecom,Patch + désactiver la Web UI exposée
+cve,CVE-2023-20273,Cisco IOS XE Web UI — injection de commandes / élévation,hard,durable_pattern,HIGH,2023,R3,Telecom,Patch prioritaire
+cve,CVE-2018-0171,Cisco Smart Install — RCE (usage confirmé par Cisco),hard,durable_pattern,HIGH,2018,R3,Telecom,Désactiver Smart Install (no vstack)
+cve,CVE-2024-21887 + CVE-2023-46805,Ivanti Connect/Policy Secure — chaîne bypass + injection,hard,durable_pattern,HIGH,2024,R3,Telecom,Patch + vérification intégrité Ivanti
+cve,CVE-2024-3400,Palo Alto PAN-OS GlobalProtect — injection de commandes,hard,durable_pattern,HIGH,2024,R3,Telecom,Patch prioritaire
+cve,CVE-2023-48788,FortiClient EMS — injection SQL,hard,durable_pattern,MEDIUM,2023,R10,Telecom,Patch
+asset,Citrix NetScaler Gateway,Vecteur d'accès initial chez un opérateur télécom européen (juil. 2025),near-hard,durable_pattern,MEDIUM,2025-07,R4,Europe,Patch + revue des sessions NetScaler
+malware,SnappyBee (Deed RAT),Backdoor chargée par DLL side-loading via logiciel légitime,hard,stable_tracking,MEDIUM,2025-07,R4,Europe,Hunt DLL side-loading sur logiciels signés
+malware,JumbledPath (S1206),Utilitaire de capture de paquets à distance sur équipements réseau (logiciel MITRE),hard,stable_tracking,HIGH,2025,M1,Telecom,Hunt binaires inconnus sur équipements Linux/réseau
+behavioral,Session SPAN/RSPAN/ERSPAN ou miroir de paquets non documenté,Duplication de trafic à des fins d'interception (T1020.001),hard,durable_pattern,HIGH,2025,M1,Telecom,Alert changement de configuration
+behavioral,Activation Guest Shell / IOx sur Cisco IOS XE,"Exécution en conteneur sur l'équipement (T1610, T1543.005)",hard,durable_pattern,HIGH,2025,M1,Telecom,Alert + désactiver si non requis
+behavioral,"Nouvelle ACL, compte local, clé SSH autorisée ou service sur port non standard","Persistance sur équipement réseau (T1098.004, T1136.001, T1571)",hard,durable_pattern,HIGH,2025,M1,Telecom,Diff de configuration quotidien vs référence
+behavioral,Tunnel GRE/IPsec inattendu ou modification de pare-feu réseau,"Contournement de bordure (T1572, T1599, T1686.002)",near-hard,durable_pattern,HIGH,2025,M1,Telecom,Alert
+behavioral,Effacement d'historique/journaux sur l'équipement,"Anti-forensique (T1070.003/.007/.009, T1685.006)",near-hard,durable_pattern,HIGH,2025,M1,Telecom,Journalisation distante (syslog/TACACS+) obligatoire
+behavioral,Fichiers artex-probe-NNNNN / comptes ArtexProbe / .jsp éphémères,Artefacts du framework agentique ARTEX (tous acteurs confondus),hard,durable_pattern,HIGH,2026-08,R2,ARTEX,Alert — ne PAS en déduire une attribution Salt Typhoon
+behavioral,URLs webhook.site en rotation + curl récupérant des scripts PS/BAT générés,Exfiltration des résultats de commandes par ARTEX,near-hard,durable_pattern,HIGH,2026-08,R2,ARTEX,Bloquer webhook.site/OAST en sortie des serveurs
+behavioral,"Rafales d'API (2-25 s), password spraying >2 900/min",Signature de vitesse des frameworks agentiques,near-hard,durable_pattern,HIGH,2026-11,R1,ARTEX,Détection de vélocité / séquence

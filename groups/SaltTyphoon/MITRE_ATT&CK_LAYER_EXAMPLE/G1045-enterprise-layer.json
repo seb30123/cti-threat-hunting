@@ -1,0 +1,496 @@
+{
+  "name": "Salt Typhoon (G1045)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Layer officielle MITRE ATT&CK Enterprise pour G1045, generee depuis attack-stix-data v20.1 (5 nov. 2026).",
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#2c3e50"
+    ],
+    "minValue": 0,
+    "maxValue": 1
+  },
+  "legendItems": [
+    {
+      "label": "Technique attribuee a G1045",
+      "color": "#2c3e50"
+    }
+  ],
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true
+  },
+  "hideDisabled": true,
+  "techniques": [
+    {
+      "techniqueID": "T1005",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1016",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1020.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021.004",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1027.010",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1040",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1048.003",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.004",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.006",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.008",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.013",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1070.003",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1070.007",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1070.009",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1071.002",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1072",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1090.003",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1095",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1098.004",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1110.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1110.002",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1132.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1136",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1136.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1199",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1543.005",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1548.003",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1556",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1569",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1571",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1572",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1583.003",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1584.008",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1585.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1587",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1587.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1588.002",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1588.005",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1590.004",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1595",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1599",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1602.001",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1602.002",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1610",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1685",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1685.006",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1686",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1686.002",
+      "score": 1,
+      "color": "#2c3e50",
+      "comment": "MITRE G1045 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    }
+  ]
+}

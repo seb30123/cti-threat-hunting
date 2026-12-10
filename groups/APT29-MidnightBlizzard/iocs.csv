@@ -1,0 +1,23 @@
+type,indicator,description,evidence,freshness,confidence,first_seen,source_ref,campaign,action
+note,Implants régénérés par IA jusqu'à non-détection,"Les hashes ont une demi-vie très courte : prioriser identité, infrastructure, comportement. Listes complètes (IPs, hashes) dans le téléchargement IOC du rapport Anthropic (R1)",soft,volatile,HIGH,2026-09,R1,GTG-20006,Hunting comportemental plutôt que blocage de hashes
+domain,ms365-live[.]com,Domaine imitant Microsoft 365 (phishing / vol de jetons),near-hard,maybe_expired,HIGH,2026,R1,GTG-20006,Block DNS/proxy + hunt historique
+domain,m365-owa[.]com,Domaine imitant Outlook Web Access,near-hard,maybe_expired,HIGH,2026,R1,GTG-20006,Block DNS/proxy + hunt historique
+domain,chamber-ua[.]org,Domaine imitant une chambre de commerce ukrainienne (leurre),near-hard,maybe_expired,HIGH,2026,R1,GTG-20006,Block DNS/proxy + hunt historique
+domain,chathamhouse[.]eu,Domaine imitant le think tank Chatham House (leurre diplomatique),near-hard,maybe_expired,HIGH,2026,R1,GTG-20006,Block DNS/proxy + hunt historique
+domain,russianearabroad[.]com,Infrastructure d'opération,near-hard,maybe_expired,HIGH,2026,R1,GTG-20006,Block DNS/proxy + hunt historique
+domain,mgsend[.]org,Infrastructure d'envoi,near-hard,maybe_expired,HIGH,2026,R1,GTG-20006,Block DNS/proxy + hunt historique
+email,events@embassy-protocol[.]int,Expéditeur de leurres « protocole d'ambassade »,near-hard,maybe_expired,HIGH,2026,R1,GTG-20006,Bloquer à la passerelle mail + hunt
+filename,msedgeupdate_v3.exe,Fausse mise à jour Edge (horodatage IOC du 7 mai 2026),hard,stable_tracking,HIGH,2026-05,R1,GTG-20006,Hunt nom hors %ProgramFiles%\Microsoft
+filename,WUEngine.exe,Implant Windows imitant Windows Update,hard,stable_tracking,HIGH,2026,R1,GTG-20006,Hunt nom hors chemins système légitimes
+filename,fix_network.apk,Charge Android servie par leurre « réparation réseau »,hard,stable_tracking,HIGH,2026,R1,GTG-20006,MTD/MDM : bloquer sideloading
+malware,PowerChrome / Shadow C2 / MiniPlasma / CloudSyncSvc,"Familles Windows (implants, C2, stealer navigateur)",hard,stable_tracking,HIGH,2026,R1,GTG-20006,Règles EDR/YARA éditeurs
+malware,ChocoShell,"Infostealer PowerShell en mémoire, désactive AMSI, vole cookies/mots de passe/jetons SSO M365/Wi-Fi",hard,durable_pattern,HIGH,2026-05,R2,CaptiveCrunch,Alert AMSI bypass + PowerShell en mémoire depuis navigateur
+malware,GiftDrop (Android) / DarkSword (iOS),RAT Android (rebrand GiftsExpress) et chaîne d'exploitation iOS,hard,stable_tracking,HIGH,2026,R1,GTG-20006,MTD + mises à jour OS forcées pour profils exposés
+tool,Embassy Kit,Framework de device code phishing Entra ID,near-hard,durable_pattern,HIGH,2026,R1,GTG-20006,Bloquer device code flow (Conditional Access)
+tool,WPPConnect,Bibliothèque open source détournée pour lier des comptes WhatsApp en companion device,soft,durable_pattern,MEDIUM,2026,R1,GTG-20006,Sensibilisation : vérifier les appareils liés WhatsApp
+behavioral,Connexion Entra ID avec AuthenticationProtocol=deviceCode inhabituelle,Phishing device code (Embassy Kit / CaptiveCrunch à partir du 16 juil.),hard,durable_pattern,HIGH,2026-07,R2,CaptiveCrunch,Critical alert + révocation sessions
+behavioral,Enregistrement d'appareil Entra hors MDM après connexion à risque,Persistance automatisée par IA (T1098.005),hard,durable_pattern,HIGH,2026,R1,GTG-20006,Alert + revue des appareils enregistrés
+behavioral,MailItemsAccessed / export Graph en volume inhabituel,Exfiltration massive de boîtes (≥8 organisations),hard,durable_pattern,HIGH,2026,R1,GTG-20006,Alert volumétrie + revue permissions
+behavioral,Changement DNS sur portail captif / page de mise à jour servie par réseau invité,"CaptiveCrunch : AitM sur Wi-Fi d'hôtels et centres de conférence (US/Europe, depuis mai 2026)",near-hard,durable_pattern,HIGH,2026-05,R2,CaptiveCrunch,VPN always-on avant authentification ; jamais d'identifiants pro sur portail invité
+behavioral,powershell/mshta lancé par explorer.exe après collage (RunMRU),Exécution ClickFix,hard,durable_pattern,HIGH,2026,R2,CaptiveCrunch,Alert EDR
+behavioral,Désactivation Windows Update/WSUS ou services de sécurité hors fenêtre,Gel des mises à jour de sécurité (patch suppression),near-hard,durable_pattern,MEDIUM,2026,R1,GTG-20006,Alert intégrité des services

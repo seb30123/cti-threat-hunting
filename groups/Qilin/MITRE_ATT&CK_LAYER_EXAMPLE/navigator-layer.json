@@ -1,0 +1,537 @@
+{
+  "name": "Qilin / Agenda (S1242) — Layer CTI (Evidence cutoff: Oct 2026)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping ATT&CK Enterprise v20 de Qilin (RaaS, ex-Agenda, reecrit en Rust). Base: MITRE S1242 + corroboration Cisco Talos, Arctic Wolf, MoxFIVE, SOCRadar, CyberFlorida. Violet=HIGH, Rose=Impact, Orange=C2. Donnees de sources publiques.",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "Linux",
+      "ESXi",
+      "Network"
+    ]
+  },
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true
+  },
+  "hideDisabled": false,
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#9B59B6"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "HIGH — MITRE S1242 (v20)",
+      "color": "#9B59B6"
+    },
+    {
+      "label": "Impact / sabotage",
+      "color": "#E84393"
+    },
+    {
+      "label": "Command & Control",
+      "color": "#FF6B35"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Evidence cutoff",
+      "value": "2026-10-27"
+    },
+    {
+      "name": "MITRE",
+      "value": "S1242 (ATT&CK v20)"
+    },
+    {
+      "name": "Techniques",
+      "value": "52"
+    },
+    {
+      "name": "Alias",
+      "value": "Agenda / Qilin.B"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#241A35",
+  "techniques": [
+    {
+      "techniqueID": "T1190",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1566.001",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1566.002",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1047",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1053.005",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.001",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.003",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1106",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1204.001",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1204.002",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.001",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.004",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1548.002",
+      "tactic": "privilege-escalation",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1112",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1222",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1484.001",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1685",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1685.005",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1688",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.013",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.004",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.005",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1055.001",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.004",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1134",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1480",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1480.002",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1678",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.001",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1007",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1012",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1016",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1018",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1057",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1069.002",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1082",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1083",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1087.001",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1087.002",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1135",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1673",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1680",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.002",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.004",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1570",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "#9B59B6",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1071.002",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#FF6B35",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1219.002",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#FF6B35",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1486",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1489",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1490",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1491.001",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1529",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "MITRE S1242 (Qilin/Agenda), ATT&CK v20",
+      "enabled": true,
+      "showSubtechniques": false
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "name": "Salt Typhoon (G1045) — Layer CTI (Evidence cutoff: déc. 2026)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping ATT&CK Enterprise v20.1 de Salt Typhoon (RPC, MSS + sous-traitants). Base : 58 techniques officielles G1045 + ajouts 2025-2026 (ARTEX/Microsoft, Darktrace). Bleu = officiel MITRE ; vert = lié à l'IA (MEDIUM, cf. nuance) ; orange = ajout éditeur.",
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true
+  },
+  "hideDisabled": false,
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#E74C3C"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "Officiel MITRE G1045",
+      "color": "#4A69BD"
+    },
+    {
+      "label": "Lié à l'IA (ARTEX) — MEDIUM",
+      "color": "#00B894"
+    },
+    {
+      "label": "Ajout éditeur — MEDIUM",
+      "color": "#F39C12"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Evidence cutoff",
+      "value": "2026-12-10"
+    },
+    {
+      "name": "MITRE",
+      "value": "G1045 (v20.1, modifié 23 sept. 2026)"
+    },
+    {
+      "name": "Techniques",
+      "value": "62"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#1B1F3B",
+  "techniques": [
+    {
+      "techniqueID": "T1590.004",
+      "tactic": "reconnaissance",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1595",
+      "tactic": "reconnaissance",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1595.002",
+      "tactic": "reconnaissance",
+      "score": 60,
+      "color": "#00B894",
+      "comment": "MEDIUM — Reconnaissance réseau accélérée par ARTEX (activité associée par Microsoft aux acteurs listés) [Microsoft (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1583.003",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1584.008",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1585.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1587",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1587.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1588.002",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1588.005",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1588.007",
+      "tactic": "resource-development",
+      "score": 60,
+      "color": "#00B894",
+      "comment": "MEDIUM — Intégration du framework agentique ARTEX dans l'outillage (nov. 2026) — aucune intrusion ARTEX précise publiquement rattachée à Salt Typhoon [Microsoft (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1190",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1199",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.004",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.006",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.008",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.013",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1072",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1569",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1610",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1098.004",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1136",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1136.001",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1543.005",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1556",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1548.003",
+      "tactic": "privilege-escalation",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1599",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1685",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1685.006",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1686",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1686.002",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.010",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.003",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.007",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.009",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1574.001",
+      "tactic": "stealth",
+      "score": 60,
+      "color": "#F39C12",
+      "comment": "MEDIUM — SnappyBee chargé par DLL side-loading via logiciel légitime (opérateur télécom européen, 2025) [Darktrace (R4)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1040",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1110.001",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1110.002",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1110.003",
+      "tactic": "credential-access",
+      "score": 60,
+      "color": "#00B894",
+      "comment": "MEDIUM — Attaques d'identifiants accélérées par ARTEX (générique aux acteurs listés) [Microsoft (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1552.001",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1016",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1018",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1046",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1082",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.001",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.004",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1005",
+      "tactic": "collection",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1602.001",
+      "tactic": "collection",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1602.002",
+      "tactic": "collection",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1071.001",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1071.002",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1090",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1090.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1095",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1105",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1132.001",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1571",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1572",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1020.001",
+      "tactic": "exfiltration",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1048.003",
+      "tactic": "exfiltration",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Attribué par MITRE (AA25-239A, Cisco Talos, Trend Micro…) [MITRE G1045]",
+      "enabled": true,
+      "showSubtechniques": false
+    }
+  ]
+}

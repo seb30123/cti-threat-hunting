@@ -1,0 +1,327 @@
+{
+  "name": "APT29 / Midnight Blizzard — activité 2026 (GTG-20006, CaptiveCrunch)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping ATT&CK Enterprise v20.1 de l'activité 2025-2026 d'APT29/Midnight Blizzard (SVR) : opération orchestrée par IA documentée par Anthropic (GTG-20006, déc. 2025-août 2026) et campagne CaptiveCrunch (Storm-2945, Microsoft, juil. 2026). Vert = étape documentée comme assistée par IA.",
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true
+  },
+  "hideDisabled": false,
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#E74C3C"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "Étape assistée par IA (documentée)",
+      "color": "#00B894"
+    },
+    {
+      "label": "HIGH",
+      "color": "#E74C3C"
+    },
+    {
+      "label": "MEDIUM",
+      "color": "#F39C12"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Evidence cutoff",
+      "value": "2026-12-10"
+    },
+    {
+      "name": "MITRE",
+      "value": "G0016 (v20.1)"
+    },
+    {
+      "name": "Techniques",
+      "value": "30"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#1B1F3B",
+  "techniques": [
+    {
+      "techniqueID": "T1589.002",
+      "tactic": "reconnaissance",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Constitution automatisée des listes de cibles de phishing [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1593",
+      "tactic": "reconnaissance",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Collecte d'informations publiques sur les cibles [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1595",
+      "tactic": "reconnaissance",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Fingerprinting messagerie / accès distant de >24 organisations gouvernementales ukrainiennes [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1583.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Recherche et enregistrement de domaines par workflows IA (ms365-live[.]com, chathamhouse[.]eu…) [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1583.003",
+      "tactic": "resource-development",
+      "score": 60,
+      "color": "#00B894",
+      "comment": "MEDIUM — Configuration d'hébergement automatisée [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1584.002",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Identifiants admin de 3 prestataires hôteliers compromis puis enregistrements DNS modifiés (portails captifs) [Anthropic + Microsoft] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1587.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Implants Windows (PowerChrome, WUEngine, Shadow C2, MiniPlasma, CloudSyncSvc), Android GiftDrop, chaîne iOS DarkSword [Anthropic (R1)] — assisté par IA",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1588.007",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Claude / Claude Code (skills) utilisé comme couche d'orchestration de l'opération [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1608.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Staging des implants reconstruits sur hébergement jetable [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1189",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Fausses pages de mise à jour navigateur/OS servies via portails captifs d'hôtels [Microsoft CaptiveCrunch (R2-R5)] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1566.002",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Phishing par lien ; envoi automatisé des campagnes [Anthropic + Microsoft] — assisté par IA",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1566.003",
+      "tactic": "initial-access",
+      "score": 60,
+      "color": "#F39C12",
+      "comment": "MEDIUM — WhatsApp contre au moins deux ex-hauts responsables ukrainiens [Anthropic (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.001",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — ChocoShell : infostealer PowerShell exécuté entièrement en mémoire [Microsoft CaptiveCrunch (R2-R5)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1204.002",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Fausses mises à jour : msedgeupdate_v3.exe, fix_network.apk [Anthropic + Microsoft]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1204.004",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Leurres ClickFix (faux « réparation réseau », vérification web) [Anthropic + Microsoft] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1098.005",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Enregistrement automatisé d'appareils contrôlés par l'acteur dans les tenants victimes [Anthropic (R1)] — assisté par IA",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1685",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Désactivation d'AMSI (ChocoShell) ; charges conçues pour geler les mises à jour de sécurité [Anthropic + Microsoft] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Boucle agentique détection → modification → reconstruction des implants jusqu'à non-détection [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.005",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Noms imitant des binaires légitimes (msedgeupdate_v3.exe, WUEngine.exe) [Anthropic (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1528",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Phishing « device code » Entra ID (framework « Embassy Kit »), vol de jetons M365 [Anthropic + Microsoft] — assisté par IA",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1539",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Vol de cookies de session (ChocoShell) [Microsoft CaptiveCrunch (R2-R5)] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1555.003",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Stealer de mots de passe navigateur [Anthropic + Microsoft] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1557",
+      "tactic": "credential-access",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Manipulation DNS/HTTP des réseaux Wi-Fi invités (portails captifs) — AitM [Microsoft CaptiveCrunch (R2-R5)] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1550.001",
+      "tactic": "lateral-movement",
+      "score": 60,
+      "color": "#00B894",
+      "comment": "MEDIUM — Réutilisation des jetons M365 volés [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1056.001",
+      "tactic": "collection",
+      "score": 60,
+      "color": "#F39C12",
+      "comment": "MEDIUM — Keyloggers déployés via CaptiveCrunch [The Register (R5)] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1114.002",
+      "tactic": "collection",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — Exports massifs de boîtes aux lettres (≥ 8 organisations, dont un parquet national) [Anthropic (R1)] — assisté par IA",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1125",
+      "tactic": "collection",
+      "score": 60,
+      "color": "#F39C12",
+      "comment": "MEDIUM — Jetons de flux caméras récupérés via des failles d'autorisation de services de streaming [Anthropic (R1)] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1213",
+      "tactic": "collection",
+      "score": 60,
+      "color": "#F39C12",
+      "comment": "MEDIUM — Vol des registres d'identité et du commerce d'une autorité gouvernementale nord-africaine [Anthropic (R1)] — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1071.001",
+      "tactic": "command-and-control",
+      "score": 60,
+      "color": "#00B894",
+      "comment": "MEDIUM — Shadow C2 ; agents de surveillance du C2 signalant les compromissions [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1567",
+      "tactic": "exfiltration",
+      "score": 60,
+      "color": "#00B894",
+      "comment": "MEDIUM — Centaines de Go extraits et organisés avec l'aide de Claude [Anthropic (R1)] — assisté par IA — NON présent dans G0016",
+      "enabled": true,
+      "showSubtechniques": false
+    }
+  ]
+}

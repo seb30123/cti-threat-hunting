@@ -1,0 +1,201 @@
+{
+  "name": "CyberAv3ngers / GreenJuliett — ATT&CK Enterprise (déc. 2026)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Volet IT/bordure et IA de CyberAv3ngers (GreenJuliett pour Recorded Future) : reconnaissance FOFA, FortiGate, proxies, IA (LiteLLM/Claude, ChatGPT 2024) + techniques Enterprise de la backdoor IOControl (S9046). Vert = lié à l'IA.",
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true
+  },
+  "hideDisabled": false,
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#E74C3C"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "Lié à l'IA",
+      "color": "#00B894"
+    },
+    {
+      "label": "Officiel MITRE (IOControl)",
+      "color": "#4A69BD"
+    },
+    {
+      "label": "HIGH",
+      "color": "#E74C3C"
+    },
+    {
+      "label": "MEDIUM",
+      "color": "#F39C12"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Evidence cutoff",
+      "value": "2026-12-10"
+    },
+    {
+      "name": "Techniques",
+      "value": "16"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#1B1F3B",
+  "techniques": [
+    {
+      "techniqueID": "T1595.002",
+      "tactic": "reconnaissance",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Scans de pare-feu FortiGate en bordure d'OT (Bahreïn, Israël, Jordanie, Koweït, Arabie saoudite, Qatar ; août-oct. 2026) [Recorded Future (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1596.005",
+      "tactic": "reconnaissance",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Recherche de cibles exposées via le moteur FOFA [C4 / ANSSI (R2)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1682",
+      "tactic": "reconnaissance",
+      "score": 100,
+      "color": "#00B894",
+      "comment": "HIGH — ChatGPT utilisé pour rechercher identifiants PLC par défaut, lister PLC/électriciens en Jordanie, écrire des scripts Modbus TCP [OpenAI 2024 via Recorded Future (R1, R3)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1588.007",
+      "tactic": "resource-development",
+      "score": 60,
+      "color": "#00B894",
+      "comment": "MEDIUM — Passerelle LiteLLM et applis de chat persanophones auto-hébergées ; échanges avec infrastructure hébergeant Claude (indicateurs, abus non confirmé) [Recorded Future (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1190",
+      "tactic": "initial-access",
+      "score": 60,
+      "color": "#F39C12",
+      "comment": "MEDIUM — Ciblage pour exploitation des FortiGate exposés [Recorded Future (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1037.004",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Comportement de la backdoor IOControl [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.002",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Comportement de la backdoor IOControl [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.013",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Comportement de la backdoor IOControl [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.004",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Comportement de la backdoor IOControl [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.009",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Comportement de la backdoor IOControl [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1140",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Comportement de la backdoor IOControl [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1033",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Comportement de la backdoor IOControl [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1082",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Comportement de la backdoor IOControl [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1124",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#4A69BD",
+      "comment": "HIGH — Comportement de la backdoor IOControl [MITRE S9046 (IOControl)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1090.003",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#E74C3C",
+      "comment": "HIGH — Réseau d'anonymisation (proxies) entre opérateurs et cibles [Recorded Future (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1572",
+      "tactic": "command-and-control",
+      "score": 60,
+      "color": "#00B894",
+      "comment": "MEDIUM — Tunneling Chisel (relevé par Recorded Future dans la chaîne agentique observée) [Recorded Future (R1)]",
+      "enabled": true,
+      "showSubtechniques": false
+    }
+  ]
+}

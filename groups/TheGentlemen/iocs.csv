@@ -1,0 +1,54 @@
+type,indicator,description,evidence,freshness,confidence,first_seen,source_ref,campaign,action
+hash_sha256,22b38dad7da097ea03aa28d0614164cd25fafeb1383dbc15047e34c8050f6f67,Encrypteur The Gentlemen (Windows/Go),hard,stable_tracking,HIGH,2026-05,R1,RaaS,Block + hunt
+hash_sha256,078163d5c16f64caa5a14784323fd51451b8c831c73396b967b4e35e6879937b,PsExec embarqué dans le payload (self-spread),hard,stable_tracking,HIGH,2026-05,R1,RaaS,Block + hunt
+hash_sha256,fe1033335a045c696c900d435119d210361966e2fb5cd1ba3382608cfa2c8e68,Fond d'ecran ransom (gentlemen.bmp),hard,stable_tracking,HIGH,2026-05,R1,RaaS,Hunt endpoints
+hash_sha256,f918535f974591ef031bd0f30a8171e3da27a6754e6426a8ba095f83195661c8,Encrypteur G_hlm7jj_windows_amd64.exe (incident Huntress),hard,stable_tracking,HIGH,2026-05,R6,RaaS,Block + hunt
+hash_sha256,91017846dd71fbbfcd40f116aca8d4c66f51583cb26fa9a54de0e1f08c9cd40f,Echantillon SetupGps2.exe (corpus Ransom-ISAC),hard,stable_tracking,HIGH,2026-04,R9,RaaS,Block + hunt
+hash_sha256,025fc0976c548fb5a880c83ea3eb21a5f23c5d53c4e51e862bb893c11adf712a,Locker Windows (Check Point),hard,stable_tracking,HIGH,2026-04,R4,RaaS,Block + hunt
+hash_sha256,1334f0189a8e6dbc48456fa4b482c5726ab7609f7fa652fcc4c1a96f2334436f,Locker Windows (Check Point),hard,stable_tracking,HIGH,2026-04,R4,RaaS,Block + hunt
+hash_sha256,1eece1e1ba4b96e6c784729f0608ad2939cfb67bc4236dfababbe1d09268960c,Locker Linux/ESXi (Check Point),hard,stable_tracking,HIGH,2026-04,R4,RaaS,Block + hunt
+hash_sha256,51b9f246d6da85631131fcd1fabf0a67937d4bdde33625a44f7ee6a3a7baebd2,Premier echantillon Windows soumis a VirusTotal (DLS deja embarquee),hard,stable_tracking,HIGH,2025-07,R3,Pre-RaaS,Hunt historique
+hash_sha256,3ab9575225e00a83a4ac2b534da5a710bdcf6eb72884944c437b5fbe5c5c9235,Echantillon Windows analyse par Cybereason,hard,stable_tracking,HIGH,2025-11,R3,RaaS,Block + hunt
+hash_sha1,c12c4d58541cc4f75ae19b65295a52c559570054,Encrypteur (Trend Micro Ransom.Win64.GENTLEMAN.THHAIBE),hard,stable_tracking,HIGH,2025-09,R8,RaaS,Block + hunt
+hash_sha1,c0979ec20b87084317d1bfa50405f7149c3b5c5f,Outil KILLAV initial (Trojan.Win64.KILLAV),hard,stable_tracking,HIGH,2025-09,R8,RaaS,Block + hunt
+hash_sha1,df249727c12741ca176d5f1ccba3ce188a546d28,Outil KILLAV patche (Allpatch2.exe),hard,stable_tracking,HIGH,2025-09,R8,RaaS,Block + hunt
+hash_sha1,e00293ce0eb534874efd615ae590cf6aa3858ba4,PowerRun.exe (abus escalade privileges),hard,stable_tracking,HIGH,2025-09,R8,RaaS,Hunt
+hash_sha1,82ED942A52CDCF120A8919730E00BA37619661A3,Driver vulnerable ThrottleBlood.sys (BYOVD GentleKiller),hard,durable_pattern,HIGH,2026-06,R5,GentleKiller,Block via blocklist drivers (CVE-2025-7771)
+hash_sha256,2d91a78e739891c9854c254f5b2a6b84c0e167dfa253466cbccd2cdd1c20145d,Driver vulnerable G11.sys (rootkit PoisonX - BYOVD),hard,durable_pattern,HIGH,2026-06,R5,GentleKiller,Block via blocklist drivers
+hash_sha256,ccdde8091d63eaafbe30d9f0482afd245abc10ab16e21ae9254e51e42cb80ae8,Driver vulnerable dmx.sys (Zemana WatchDog - BYOVD),hard,durable_pattern,HIGH,2026-07,R7,GentleKiller,Block via blocklist drivers
+hash_sha256,0be8f415a485b11747bcfd71c9cd9781e090354728f076791ed6845b69ed78fb,Driver vulnerable nogbc.sys (BYOVD),hard,durable_pattern,HIGH,2026-07,R7,GentleKiller,Block via blocklist drivers
+hash_sha1,BA914FE77B177B45799403B16DD14765C510A074,Driver eb.sys detourne (variante Kaspersky GentleKiller),hard,durable_pattern,HIGH,2026-06,R5,GentleKiller,Block via blocklist drivers
+hash_sha1,1FA071303FB846308571E64727501FB98B1C2BE6,Driver havoc.sys (Huawei audio - HavocKiller),hard,durable_pattern,HIGH,2026-06,R5,GentleKiller,Block via blocklist drivers
+hash_sha256,a348f5fa048a09188bd706fd3d4efca978990caf3355ecfee501c9f1e19c0efd,Binaire EDR-killer masque (acronis.exe - Sophos),hard,stable_tracking,HIGH,2026-07,R7,GentleKiller,Block + hunt
+hash_sha256,50f2cdf16f05da9253fa2d6eb60d5a42da14c02c551c0874c9e953d4119da69c,Binaire EDR-killer masque (sophos.exe - Sophos),hard,stable_tracking,HIGH,2026-07,R7,GentleKiller,Block + hunt
+hash_sha1,A5CF917EC4A7DFBDFA43621398604805D860C718,Infostealer OxideHarvest (buildx641.exe - affilie quant),hard,stable_tracking,MEDIUM,2026-06,R5,OxideHarvest,Block + hunt
+ip,194.87.31.69,Hote SFTP d'exfiltration rclone (port 2222 dans la config),near-hard,maybe_expired,HIGH,2025-09,R2,RaaS,Hunt egress + block apres validation
+ip,193.233.202.17,C2 SystemBC/SOCKS (tache planifiee WindowsConnSvc),near-hard,maybe_expired,HIGH,2026-05,R6,RaaS,Hunt egress + block apres validation
+ip,77.110.122.137,C2 (beacon tache planifiee port 37182),near-hard,maybe_expired,HIGH,2026-05,R6,RaaS,Hunt egress + block apres validation
+ip,45.227.254.43,Serveur C2 expose (ecosysteme partage INC/Gentlemen - framework Phantom),soft,maybe_expired,MEDIUM,2026-09,R11,INC/Gentlemen,Hunt egress + block apres validation
+ip,179.60.149.68,Serveur adversaire lie (ecosysteme partage INC/Gentlemen),soft,maybe_expired,MEDIUM,2026-09,R11,INC/Gentlemen,Hunt egress
+ip,138.124.113.210,Serveur adversaire lie (ecosysteme partage INC/Gentlemen),soft,maybe_expired,MEDIUM,2026-09,R11,INC/Gentlemen,Hunt egress
+domain,system-strategy[.]org,Infrastructure ecosysteme partage INC/Gentlemen,soft,maybe_expired,MEDIUM,2026-09,R11,INC/Gentlemen,Hunt DNS + proxy
+domain,cloud-update[.]live,Infrastructure ecosysteme partage INC/Gentlemen,soft,maybe_expired,MEDIUM,2026-09,R11,INC/Gentlemen,Hunt DNS + proxy
+domain,driverupdate[.]app,Infrastructure ecosysteme partage INC/Gentlemen,soft,maybe_expired,MEDIUM,2026-09,R11,INC/Gentlemen,Hunt DNS + proxy
+filename,README-GENTLEMEN.txt,Ransom note deposee dans chaque repertoire chiffre,hard,durable_pattern,HIGH,2025-07,R1,RaaS,Hunt FS + detection ransom note
+filename,gentlemen.bmp,Fond d'ecran de rancon depose dans %TEMP%,hard,durable_pattern,HIGH,2025-09,R1,RaaS,Hunt endpoints
+extension,.7mtzhh / .umc16h / .fjn1jw / .i8p14s / .hlm7jj,Extension de chiffrement (ALEATOIRE par build - 6-16 chars),near-hard,durable_pattern,HIGH,2025-09,R8,RaaS,Detection comportementale (extension aleatoire = marqueur) PAS un IOC statique
+scheduled_task,"UpdateSystem / UpdateUser / gentlemen_system",Taches planifiees d'execution/persistence (SYSTEM + user),hard,durable_pattern,HIGH,2026-05,R1,RaaS,Alert creation tache nommee gentlemen* / Update*
+scheduled_task,"WindowsConnSvc / SafeSync / DefU / UpdateGU / DefSvc / UpdateSvc",Taches/services de persistence et proxy C2 (self-spread),hard,durable_pattern,HIGH,2026-05,R1,RaaS,Alert creation tache/service inhabituel SYSTEM
+registry_key,"HKLM\...\Run\GupdateS ; HKCU\...\Run\GupdateU",Cles Run de persistence redondante,near-hard,durable_pattern,HIGH,2026-05,R1,RaaS,Alert creation cle Run GupdateS/GupdateU
+share,share$,Partage SMB cache a acces anonyme cree pour self-spread,near-hard,durable_pattern,HIGH,2026-05,R1,RaaS,Alert creation partage cache + acces anonyme LSA
+account,"support_fortinet / badmin / forti-api",Comptes backdoor crees sur FortiGate,near-hard,durable_pattern,HIGH,2026-03,R2,RaaS,Audit comptes admin FortiGate hors referentiel
+account,"MicrosoftSupporte / oldadministrator",Comptes de domaine/admin crees en intrusion,soft,durable_pattern,MEDIUM,2026-03,R2,RaaS,Alert creation compte + ajout groupe privilegie
+filepath,/opt/updateamd ; /bin/.vmware-authd,Chemins de l'encrypteur Linux/NAS et ESXi,near-hard,durable_pattern,HIGH,2026-04,R4,RaaS,Hunt FIM ESXi/Linux + crontab @reboot
+filepath,C:\PerfLogs\ ; C:\Temp\ ; C:\Windows\Temp\,Repertoires de staging d'outils et payloads,soft,durable_pattern,MEDIUM,2026-02,R7,RaaS,Hunt executables hors chemins legitimes
+behavioral,vssadmin delete shadows /all /quiet,Suppression des clichés instantanés (anti-recovery),hard,durable_pattern,HIGH,2025-09,R1,RaaS,Critical alert - declenchement IR
+behavioral,wmic shadowcopy delete,Suppression alternative des clichés VSS,hard,durable_pattern,HIGH,2025-09,R1,RaaS,Critical alert
+behavioral,wevtutil cl System/Application/Security,Effacement des journaux d'evenements Windows,hard,durable_pattern,HIGH,2025-09,R1,RaaS,Alert sur wevtutil cl
+behavioral,Set-MpPreference -DisableRealtimeMonitoring $true -Force,Desactivation protection temps reel Defender,hard,durable_pattern,HIGH,2026-05,R6,RaaS,Alert Set-MpPreference (tamper protection)
+behavioral,Add-MpPreference -ExclusionPath C:\ -Force,Ajout d'exclusion Defender sur la racine C:,hard,durable_pattern,HIGH,2026-05,R6,RaaS,Alert ajout exclusion large (C:\)
+behavioral,"net localgroup administrators <user> /add ; net group ""domain admins"" <user> /add /domain",Ajout de comptes a des groupes privilegies,near-hard,durable_pattern,HIGH,2026-08,R10,RaaS,Hunt ajout groupe admin (hors change control)
+behavioral,Enable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol -NoRestart,Reactivation de SMB1 (downgrade attack),near-hard,durable_pattern,HIGH,2026-04,R4,RaaS,Alert reactivation SMB1
+behavioral,BYOVD : chargement driver vulnerable signe pour tuer EDR/AV,GentleKiller / HexKiller / ThrottleBlood / HavocKiller (>400 process cibles),hard,durable_pattern,HIGH,2026-06,R5,GentleKiller,Activer Microsoft vulnerable driver blocklist / WDAC + alert load driver non signe conformement
+behavioral,"crontab @reboot sleep 60 && /bin/.vmware-authd <argv>",Persistence ESXi/Linux via crontab,near-hard,durable_pattern,HIGH,2026-04,R4,RaaS,Hunt crontab ESXi + binaires masques vmware-authd
+behavioral,exfiltration via rclone/Restic/MinIO(mc)/MEGAsync/WinSCP vers cloud,Double extorsion - exfil avant chiffrement,near-hard,durable_pattern,HIGH,2026-02,R7,RaaS,Hunt egress volumineux + binaires rclone/restic renommes (avastrclone.exe)

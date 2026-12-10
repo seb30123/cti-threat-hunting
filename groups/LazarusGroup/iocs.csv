@@ -1,0 +1,25 @@
+type,indicator,description,evidence,freshness,confidence,first_seen,campaign,action
+behavioral,Profil LinkedIn de recruteur avec photo AI-generated + peu de connexions établies anciennes,Operation Dream Job / Contagious Interview — pattern de recrutement,hard,durable_pattern,HIGH,2019+,Operation Dream Job / Contagious Interview,Alerte employes : verifier authenticite recruteurs - signaler HR
+behavioral,Téléchargement de projet GitHub/GitLab/Bitbucket lors d'entretien d'embauche crypto,Vecteur Contagious Interview — BeaverTail via repo piégé,hard,durable_pattern,HIGH,2023+,Contagious Interview,Bloquer execution code inconnu en environnement controle - VM jetable obligatoire
+behavioral,Faux CAPTCHA demandant de copier-coller commande curl dans terminal,ClickFix tactic — innovation 2024-2025,hard,durable_pattern,HIGH,2024-10,ClickFix / ClickFake Interview,Formation utilisateurs : ne jamais copier-coller commandes depuis page web
+behavioral,Employé récent (IT remote) avec identité vérifiable uniquement en ligne,Wagemole — faux IT workers nord-coréens,near-hard,durable_pattern,HIGH,2024+,Wagemole,Process d'onboarding renforcé : verification identite in-person + background check approfondi
+behavioral,Transaction multisig avec paramètres modifiés in-flight vs intention du signataire,Bybit heist pattern — injection JS dans UI wallet,hard,durable_pattern,HIGH,2025-02,TraderTraitor / Bybit,Auditer chaque transaction avant signature sur hardware wallet dédié
+behavioral,AWS session tokens utilisés depuis IP/geo inhabituelle,Bypass MFA Safe{Wallet} — Bybit,near-hard,durable_pattern,HIGH,2025-02,TraderTraitor,Rotation agressive tokens AWS + geo-fencing
+behavioral,Package npm inconnu avec downloads > moyenne + publication récente,Compromise npm — 67+ packages malveillants 2025,hard,active,HIGH,2023+,Contagious Interview npm,Auditer dependances npm - utiliser outils comme Socket.dev
+file,BeaverTail (JavaScript variant),Infostealer + downloader stage 1 — Contagious Interview,hard,active,HIGH,2023,Contagious Interview,Hunt sur hosts développeurs - signature EDR
+file,BeaverTail (C++/Qt variant),Variant déguisée en logiciel vidéoconférence legitime,hard,active,HIGH,2023,Contagious Interview,Hunt + block binaires non signés prétendant être Zoom/Teams
+file,InvisibleFerret,RAT Python modulaire stage 2 — keylog + screencap + C2,hard,active,HIGH,2023,Contagious Interview,Hunt processus Python inattendus + connexions inhabituelles
+file,OtterCookie,Évolution BeaverTail — vol tokens auth + wallets,hard,active,HIGH,2024-fin,Contagious Interview,Hunt variants stealer
+file,Tropidoor,Backdoor avancé — partage code PostNapTea (Lazarus 2022),hard,active,HIGH,2025-04,Contagious Interview,Hunt - signature YARA disponible ESET
+file,WeaselStore,Stealer ClickFix — cross-platform,hard,active,HIGH,2025,ClickFake Interview,Hunt stealer multi-plateforme
+file,TsunamiKit,Toolkit .NET + Python — crypto mining + stealer,hard,active,HIGH,2024-11,DeceptiveDevelopment,Hunt toolkit multi-stage
+file,GolangGhost / PyLangGhost,Backdoor Go/Python — post-ClickFix,hard,active,HIGH,2025-04,ClickFake Interview,Hunt binaires Go/Python inattendus
+file,RustBucket,macOS malware — AppleJeus campagne,hard,active,HIGH,2023,AppleJeus / Gleaming Pisces,Hunt macOS - signature connue
+file,FALLCHILL (historique),RAT Windows — HIDDEN COBRA,hard,expired,MEDIUM,2017,HIDDEN COBRA,Hunt historique - référence US-CERT TA17-318A
+file,HOPLIGHT (historique),Trojan Windows — North Korean,hard,expired,MEDIUM,2019,HIDDEN COBRA,US-CERT MAR-10135536-8
+domain_pattern,*.talentcheck.*,Domaines Contagious Interview — ClickFake Interview,hard,active,HIGH,2025-03,ClickFake Interview,Monitoring + blocklist
+domain_pattern,*willo*.* (fake video interview sites),Sites fake interview Contagious Interview,near-hard,durable_pattern,HIGH,2023+,Contagious Interview,Monitoring typosquatting + DNS blocklist
+eth_address,0xBc1Ac...(51 adresses FBI PSA),Adresses Ethereum utilisées pour laundering Bybit,hard,stable_tracking,HIGH,2025-02,TraderTraitor Bybit,Block transactions - voir FBI PSA 26 fev 2025 pour liste complete
+repository,GitHub/GitLab/Bitbucket repos piégés (noms crypto/Web3 projects),Repos inside job interview process,hard,active,HIGH,2023+,Contagious Interview,Analyser repos avant cloner - methode kit - executer dans VM jetable
+hash_sha256,See MITRE G0032 + ESET Virus Bulletin 2025 for current samples,Hashes regulierement mis a jour - references externes,hard,active,HIGH,2023+,Multiple,Consulter MITRE G0032 + ESET IOCs feed
+communication_channel,Telegram + X (Twitter) DMs pour initial contact Contagious Interview,Vecteur social engineering 2024-2025,hard,active,HIGH,2023+,Contagious Interview,Formation reconnaissance phishing social

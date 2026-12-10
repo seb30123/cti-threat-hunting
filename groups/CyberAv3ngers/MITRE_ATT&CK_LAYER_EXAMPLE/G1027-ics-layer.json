@@ -1,0 +1,168 @@
+{
+  "name": "CyberAv3ngers (G1027)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "ics-attack",
+  "description": "Layer officielle MITRE ATT&CK for ICS pour G1027, generee depuis attack-stix-data v20.1 (5 nov. 2026).",
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#8e44ad"
+    ],
+    "minValue": 0,
+    "maxValue": 1
+  },
+  "legendItems": [
+    {
+      "label": "Technique attribuee a G1027",
+      "color": "#8e44ad"
+    }
+  ],
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true
+  },
+  "hideDisabled": true,
+  "techniques": [
+    {
+      "techniqueID": "T0826",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0827",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0829",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0838",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0843",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0845",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0871",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0879",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0880",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0883",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0885",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0886",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0889",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T0892",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1692.001",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1694.001",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1695",
+      "score": 1,
+      "color": "#8e44ad",
+      "comment": "MITRE G1027 (ATT&CK v20.1)",
+      "enabled": true,
+      "showSubtechniques": true
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "name": "The Gentlemen (G1058) — Layer CTI (Evidence cutoff: Oct 2026)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.2.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapping ATT&CK Enterprise v20 de The Gentlemen (RaaS). Union des techniques officielles MITRE G1058 (groupe) et S9051 (ransomware) + corroboration multi-sources (Microsoft, Trend Micro, Check Point, ESET, Unit 42, Group-IB, Sophos, Huntress, Intel 471). Rose=Impact, Orange=C2, Rouge=HIGH. Toutes données de sources publiques.",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "ESXi",
+      "Network",
+      "IaaS",
+      "Containers"
+    ]
+  },
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true
+  },
+  "hideDisabled": false,
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#FF4757"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "HIGH — attribué MITRE v20",
+      "color": "#FF4757"
+    },
+    {
+      "label": "Impact / sabotage — signature RaaS",
+      "color": "#E84393"
+    },
+    {
+      "label": "Command & Control",
+      "color": "#FF6B35"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Evidence cutoff",
+      "value": "2026-10-26"
+    },
+    {
+      "name": "MITRE",
+      "value": "G1058 + S9051 (ATT&CK v20, 13 oct. 2026)"
+    },
+    {
+      "name": "Techniques Enterprise",
+      "value": "61"
+    },
+    {
+      "name": "Alias",
+      "value": "Storm-2697 / GOLD SHERWOOD"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#1A1E35",
+  "techniques": [
+    {
+      "techniqueID": "T1583.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Sophos, ESET, Check Point, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1585",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Huntress, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1585.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Sophos, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1588.002",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Intel 471, Sophos, ESET, Unit 42, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1683.001",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Intel 471, Sophos, Check Point, Huntress, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1683.002",
+      "tactic": "resource-development",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point, Unit 42",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Intel 471, Unit 42, Huntress",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1190",
+      "tactic": "initial-access",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Intel 471, ESET, Unit 42, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1047",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1053.003",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1053.005",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point, Huntress",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.001",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Trend Micro, Check Point, Huntress",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.003",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Trend Micro, Check Point, Huntress",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.012",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1106",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1569.002",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1675",
+      "tactic": "execution",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1037.003",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1037.004",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1112",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1543.003",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.001",
+      "tactic": "persistence",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1068",
+      "tactic": "privilege-escalation",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Unit 42",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1484.001",
+      "tactic": "privilege-escalation",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Trend Micro, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1222.001",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1685",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Trend Micro, Check Point, Huntress",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1685.005",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Trend Micro, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1686.003",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1689",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1690",
+      "tactic": "defense-impairment",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.002",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: ESET",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.010",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: ESET",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.001",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: ESET",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.004",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.005",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: ESET",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.003",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.004",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Trend Micro, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.007",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Trend Micro, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1564.001",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1564.012",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Trend Micro, Check Point, Huntress",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1678",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Trend Micro, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1679",
+      "tactic": "stealth",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1018",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Intel 471",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1083",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1135",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1482",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1680",
+      "tactic": "discovery",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.001",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.002",
+      "tactic": "lateral-movement",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1074.001",
+      "tactic": "collection",
+      "score": 100,
+      "color": "#FF4757",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point, Huntress, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1090",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#FF6B35",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Huntress",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1219.002",
+      "tactic": "command-and-control",
+      "score": 100,
+      "color": "#FF6B35",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1486",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Sophos, ESET, Huntress, Trend Micro, Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1489",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1490",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Trend Micro, Check Point, Unit 42",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1491.001",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1529",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1561.001",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Check Point",
+      "enabled": true,
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1657",
+      "tactic": "impact",
+      "score": 100,
+      "color": "#E84393",
+      "comment": "HIGH — MITRE G1058/S9051 (v20). Sources: Microsoft, Sophos, ESET, Check Point, Unit 42, Trend Micro",
+      "enabled": true,
+      "showSubtechniques": false
+    }
+  ]
+}

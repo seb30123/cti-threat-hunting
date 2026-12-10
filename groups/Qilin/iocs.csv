@@ -1,0 +1,40 @@
+type,indicator,description,evidence,freshness,confidence,first_seen,source_ref,campaign,action
+note,"Qilin = builds par affilie : hashes et extensions VOLATILES",Preferer la detection comportementale + reseau ; hashes a jour sur MalwareBazaar / GitHub Talos,soft,volatile,HIGH,2026,R1,RaaS,Voir sources R1/R5 pour hashes a jour
+ip,108.61.229.217,Source de session VPN (exploitation CVE-2026-0257 GlobalProtect),near-hard,maybe_expired,HIGH,2026-06,R2,PAN-OS,Hunt logins VPN + block apres validation
+ip,108.61.75.232,Source de session VPN (exploitation CVE-2026-0257),near-hard,maybe_expired,HIGH,2026-06,R2,PAN-OS,Hunt logins VPN + block apres validation
+ip,199.247.22.193,Source de session VPN (exploitation CVE-2026-0257),near-hard,maybe_expired,HIGH,2026-06,R2,PAN-OS,Hunt logins VPN + block apres validation
+ip,70.34.205.43,Source de session VPN (exploitation CVE-2026-0257),near-hard,maybe_expired,HIGH,2026-06,R2,PAN-OS,Hunt logins VPN + block apres validation
+ip,2.188.33.52,Source de session VPN (exploitation CVE-2026-0257),soft,maybe_expired,MEDIUM,2026-06,R2,PAN-OS,Hunt logins VPN
+ip,109.107.173.60,Serveur C2 Qilin,near-hard,maybe_expired,MEDIUM,2026,R6,RaaS,Hunt egress + block apres validation
+ip,186.2.163.10,Infrastructure associee Qilin,soft,maybe_expired,MEDIUM,2026,R6,RaaS,Hunt egress
+ip,92.119.159.30,Infrastructure associee Qilin,soft,maybe_expired,MEDIUM,2026,R6,RaaS,Hunt egress
+ip,31.41.244.100,C2 / leak site reporte en CTI,soft,maybe_expired,LOW,2026,R7,RaaS,Hunt egress
+domain,cloud[.]screenconnect[.]com[.]ms,Domaine typosquat ScreenConnect (livraison outil d'acces distant),near-hard,maybe_expired,MEDIUM,2026,R6,RaaS,Block DNS + hunt proxy
+domain,ocsp.verisign.com,Header Host usurpe par le profil Malleable C2 Cobalt Strike,near-hard,durable_pattern,HIGH,2025,R1,RaaS,Hunt TLS SNI vs Host mismatch (pas un block - domaine legitime)
+filename,encryptor_1.exe / encryptor_2.exe,Encrypteurs Qilin.B (deploiement dual : self-spread + shares),hard,stable_tracking,HIGH,2025,R1,Qilin.B,Block + hunt
+filename,win.exe,Payload Qilin stage dans C:\PerfLogs (campagne PAN-OS),hard,stable_tracking,HIGH,2026-06,R2,PAN-OS,Block + hunt executables dans C:\PerfLogs
+filename,README-RECOVER-<victimID>.txt,Ransom note Qilin,hard,durable_pattern,HIGH,2025,R6,RaaS,Detection ransom note
+filename,!light.bat,Script activant WDigest UseLogonCredential=1 (creds plaintext),hard,durable_pattern,HIGH,2025,R1,RaaS,Alert modif WDigest
+filename,pars.vbs,Consolidation des creds voles -> result.txt -> SMTP (encodage windows-1251),near-hard,durable_pattern,HIGH,2025,R1,RaaS,Hunt vbs + egress SMTP inhabituel
+filename,dark.sys,Driver kernel charge par l'outil dark-kill (desactivation EDR),hard,durable_pattern,HIGH,2025,R1,dark-kill,Block via vulnerable driver blocklist + alert service kernel inconnu
+filename,HRSword,Outil de kill EDR lance via mshta runas,near-hard,durable_pattern,HIGH,2025,R1,RaaS,Hunt mshta runas + HRSword
+filename,netscan.exe / nxc.exe,SoftPerfect Network Scanner / NetExec (reconnaissance),near-hard,durable_pattern,MEDIUM,2026,R2,RaaS,Hunt outils de scan hors inventaire
+extension,.<random alphanum par affilie>,Extension de chiffrement unique par campagne affilie,soft,volatile,HIGH,2025,R7,RaaS,Detection comportementale (PAS IOC statique)
+scheduled_task,TVInstallRestore,Tache planifiee SYSTEM/ONLOGON pointant un exe deguise en TeamViewer_Host_Setup,near-hard,durable_pattern,HIGH,2025,R1,RaaS,Alert creation tache TVInstallRestore
+scheduled_task,\MeshUserTask,Tache de persistence MeshAgent,near-hard,durable_pattern,MEDIUM,2026-06,R2,PAN-OS,Alert tache MeshAgent inattendue
+registry_run,"HKLM\...\Run\<6 lettres minuscules aleatoires>",Cle Run de persistence (nom aleatoire *[a-z]{6}),near-hard,durable_pattern,HIGH,2025,R1,RaaS,Hunt cle Run au nom aleatoire
+behavioral,rundll32 comsvcs.dll MiniDump <lsass_pid> ... full,Dump LSASS via comsvcs (credential access),hard,durable_pattern,HIGH,2026-06,R2,RaaS,Critical alert dump LSASS
+behavioral,ntdsutil ... ifm create full ...,Extraction NTDS.dit (IFM),hard,durable_pattern,HIGH,2026-06,R2,RaaS,Critical alert ntdsutil ifm
+behavioral,EventLogSession.GlobalSession.ClearLog() (PowerShell),Effacement de tous les journaux non vides,hard,durable_pattern,HIGH,2025,R1,RaaS,Alert clear logs massif
+behavioral,vssadmin.exe Delete Shadows /all /quiet,Suppression des cliches VSS + VSS mis en Manual,hard,durable_pattern,HIGH,2022+,R1,RaaS,Critical alert - declenchement IR
+behavioral,reg ... fDenyTSConnections /d 0,Activation RDP,near-hard,durable_pattern,HIGH,2025,R1,RaaS,Alert activation RDP hors change control
+behavioral,"net share c=c:\ /grant : everyone,full",Exposition partage admin C$ a Everyone,near-hard,durable_pattern,HIGH,2025,R1,RaaS,Alert partage Everyone full
+behavioral,reboot Safe Mode pour chiffrer sans EDR (option panel),Qilin.B/panel : chiffrement en mode sans echec,hard,durable_pattern,HIGH,2024+,R5,RaaS,Alert modif boot Safe Mode
+behavioral,Cobalt Strike loader RC4 custom + anti-sandbox MessageBoxA,Loader CS (thread-pool APIs CreateThreadpoolWait),hard,durable_pattern,HIGH,2025,R1,RaaS,Hunt beacon CS + profil Malleable ocsp.verisign.com
+behavioral,SystemBC execute avant le ransomware,Proxy/loader SOCKS,near-hard,durable_pattern,MEDIUM,2025,R1,RaaS,Hunt SystemBC
+behavioral,exfiltration Cyberduck->Backblaze / Rclone->MEGA / ProtonDrive / FileZilla,Double extorsion - exfil avant chiffrement,near-hard,durable_pattern,HIGH,2025,R1,RaaS,Hunt egress cloud + binaires rclone/cyberduck
+behavioral,"script PowerShell vCenter : disable HA/DRS, enable SSH, exec ESXi",Chiffrement hyperviseurs ESXi via vCenter,hard,durable_pattern,HIGH,2025,R1,RaaS,Alert modif config vCenter (HA/DRS/SSH/root pw)
+behavioral,Linux encryptor execute dans WSL,Contournement EDR Windows via sous-systeme Linux,near-hard,durable_pattern,MEDIUM,2025,R5,RaaS,Hunt activation/usage WSL inattendu
+tool,"RMM detournes : AnyDesk, ScreenConnect, Splashtop, TeamViewer, QuickAssist, Ngrok, MeshAgent",Acces distant/persistence,near-hard,durable_pattern,HIGH,2025,R1,RaaS,Hunt RMM hors inventaire approuve
+detection,Snort SID 65446,Signature Qilin (Cisco Talos),hard,stable_tracking,HIGH,2025,R1,RaaS,Deployer en IDS/IPS
+detection,"ClamAV: Win.Ransomware.Qilin-10044197-0 ; Win.Trojan.Systembc-10058229-0 ; Win.Loader.CobaltStrike-10058228-0",Signatures AV Talos,hard,stable_tracking,HIGH,2025,R1,RaaS,Deployer en AV
